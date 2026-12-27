@@ -1,0 +1,3300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>City Motors Driving Training School (CMD) | Zarghun Road, Quetta</title>
+  <meta name="description" content="City Motors Driving Training School (CMD) on Zarghun Road, Quetta. Professional manual and automatic driving lessons, road safety education, and parking mastery." />
+  <meta name="keywords" content="City Motors Driving Training School, CMD, Quetta driving school, Zarghun Road, manual car training, automatic car training, road safety" />
+  <meta name="theme-color" content="#070709" />
+
+  <meta property="og:title" content="City Motors Driving Training School (CMD)" />
+  <meta property="og:description" content="Learn to drive with confidence. Professional driving training for everyone." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Montserrat:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ================= CSS CUSTOM PROPERTIES ================= */
+    @property --auth-angle {
+      syntax: "<angle>";
+      initial-value: 0deg;
+      inherits: false;
+    }
+
+    :root {
+      --bg-void: #050507;
+      --bg-primary: #090a0e;
+      --bg-secondary: #101218;
+      --bg-card: #141720;
+
+      --gold-100: #fff3c4;
+      --gold-300: #ffd86b;
+      --gold-400: #f5c542;
+      --gold-500: #d4af37;
+      --gold-600: #aa821c;
+      --gold-gradient: linear-gradient(135deg, #ffe17d 0%, #f5c542 40%, #c8961e 100%);
+      --gold-glow: 0 0 28px rgba(245, 197, 66, 0.35);
+
+      /* Emerald Green & White Theme for Login/Register Card */
+      --emerald-950: #022c22;
+      --emerald-900: #064e3b;
+      --emerald-800: #065f46;
+      --emerald-600: #059669;
+      --emerald-500: #10b981;
+      --emerald-300: #6ee7b7;
+
+      --text-white: #ffffff;
+      --text-light: #e6e8ee;
+      --text-muted: #9ca3b4;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-gold: rgba(245, 197, 66, 0.32);
+
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      --max-width: 1240px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 86px;
+      background-color: var(--bg-void);
+      color: var(--text-white);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow-x: hidden;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at 15% 10%, rgba(245, 197, 66, 0.06), transparent 35%),
+        radial-gradient(circle at 85% 45%, rgba(212, 175, 55, 0.05), transparent 40%),
+        var(--bg-primary);
+      color: var(--text-light);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+
+    ::-webkit-scrollbar { width: 9px; }
+    ::-webkit-scrollbar-track { background: var(--bg-void); }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, var(--gold-500), var(--gold-600));
+      border-radius: 99px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    section {
+      padding: 100px 0;
+      position: relative;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 60px;
+    }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 18px;
+      border-radius: 999px;
+      background: rgba(245, 197, 66, 0.1);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-300);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      line-height: 1.15;
+      color: var(--text-white);
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+
+    .gold-text {
+      background: var(--gold-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    /* Official CMD Logo Frame */
+    .cmd-logo-frame {
+      position: relative;
+      border-radius: 50%;
+      overflow: hidden;
+      background: #070709;
+      border: 2px solid var(--gold-400);
+      box-shadow: 0 0 22px rgba(245, 197, 66, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .cmd-logo-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 50%;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 32px;
+      border-radius: 999px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      cursor: pointer;
+      border: none;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-gold {
+      background: var(--gold-gradient);
+      color: #09090b;
+      box-shadow: 0 10px 30px rgba(245, 197, 66, 0.35), 0 0 0 1px rgba(255, 225, 125, 0.4) inset;
+    }
+
+    .btn-gold::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+      transform: skewX(-22deg);
+      transition: 0.65s;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 38px rgba(245, 197, 66, 0.52);
+    }
+
+    .btn-gold:hover::before { left: 140%; }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-white);
+      border: 1.5px solid var(--border-gold);
+      backdrop-filter: blur(10px);
+    }
+
+    .btn-outline:hover {
+      background: rgba(245, 197, 66, 0.14);
+      border-color: var(--gold-300);
+      color: var(--gold-100);
+      transform: translateY(-3px);
+      box-shadow: var(--gold-glow);
+    }
+
+    .btn-whatsapp {
+      background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+      color: #ffffff;
+      box-shadow: 0 10px 26px rgba(37, 211, 102, 0.28);
+    }
+
+    .btn-whatsapp:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 32px rgba(37, 211, 102, 0.45);
+    }
+
+    /* ================= NAVBAR ================= */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      padding: 16px 0;
+      transition: var(--transition);
+      background: linear-gradient(180deg, rgba(5, 5, 7, 0.88) 0%, rgba(5, 5, 7, 0.3) 100%);
+    }
+
+    .navbar.scrolled {
+      padding: 11px 0;
+      background: rgba(7, 8, 12, 0.94);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-gold);
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.55);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand .cmd-logo-frame {
+      width: 52px;
+      height: 52px;
+      transition: var(--transition);
+    }
+
+    .navbar.scrolled .brand .cmd-logo-frame {
+      width: 46px;
+      height: 46px;
+    }
+
+    .brand-text { display: flex; flex-direction: column; }
+
+    .brand-title {
+      font-family: 'Cinzel', 'Montserrat', serif;
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      color: var(--text-white);
+      line-height: 1.15;
+    }
+
+    .brand-sub {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: var(--gold-400);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.84rem;
+      font-weight: 600;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      color: var(--text-light);
+      position: relative;
+      padding: 6px 0;
+      transition: var(--transition);
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: var(--gold-gradient);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--gold-300);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      width: 100%;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-login-btn {
+      padding: 10px 20px;
+      font-size: 0.76rem;
+      border-color: rgba(16, 185, 129, 0.55);
+      color: #a7f3d0;
+    }
+
+    .nav-login-btn:hover {
+      background: rgba(16, 185, 129, 0.18);
+      border-color: var(--emerald-500);
+      color: #ffffff;
+      box-shadow: 0 0 22px rgba(16, 185, 129, 0.35);
+    }
+
+    .nav-cta {
+      padding: 11px 22px;
+      font-size: 0.76rem;
+    }
+
+    .user-session-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(6, 78, 59, 0.45);
+      border: 1px solid var(--emerald-500);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #ecfdf5;
+    }
+
+    .user-session-pill[hidden] { display: none; }
+
+    .session-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #34d399;
+      box-shadow: 0 0 10px #34d399;
+    }
+
+    .session-logout-btn {
+      background: rgba(255, 255, 255, 0.12);
+      border: none;
+      color: #ffffff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .session-logout-btn:hover {
+      background: rgba(239, 68, 68, 0.7);
+    }
+
+    .hamburger {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-300);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .mobile-menu {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 6, 9, 0.97);
+      backdrop-filter: blur(20px);
+      z-index: 999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 22px;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(-16px);
+      transition: var(--transition);
+    }
+
+    .mobile-menu.open {
+      opacity: 1;
+      pointer-events: all;
+      transform: translateY(0);
+    }
+
+    .mobile-menu a {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--text-white);
+    }
+
+    .mobile-menu a:hover { color: var(--gold-400); }
+
+    /* ================= HERO SECTION ================= */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 130px 0 90px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.45) contrast(1.08);
+      animation: heroZoom 22s ease-in-out infinite alternate;
+    }
+
+    @keyframes heroZoom {
+      0% { transform: scale(1); }
+      100% { transform: scale(1.08); }
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at center, rgba(245, 197, 66, 0.14) 0%, transparent 55%),
+        linear-gradient(180deg, rgba(5, 5, 7, 0.85) 0%, rgba(7, 8, 12, 0.55) 45%, rgba(9, 10, 14, 0.98) 100%);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .hero-logo-wrap {
+      margin-bottom: 28px;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .hero-logo-ring {
+      padding: 8px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(255, 225, 125, 0.35), rgba(212, 175, 55, 0.08));
+      box-shadow: 0 0 55px rgba(245, 197, 66, 0.32);
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+
+    .hero-logo-wrap .cmd-logo-frame {
+      width: 128px;
+      height: 128px;
+      border-width: 3px;
+    }
+
+    .hero-school-pill {
+      margin-top: 16px;
+      display: inline-flex;
+      align-items: center;
+      padding: 7px 20px;
+      border-radius: 999px;
+      background: rgba(16, 18, 24, 0.8);
+      border: 1px solid var(--border-gold);
+      backdrop-filter: blur(12px);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+      color: var(--gold-300);
+    }
+
+    .hero-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(2.4rem, 6vw, 4.4rem);
+      font-weight: 900;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      color: var(--text-white);
+      margin-bottom: 18px;
+      text-shadow: 0 10px 35px rgba(0, 0, 0, 0.6);
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.1rem, 2.2vw, 1.4rem);
+      font-weight: 500;
+      color: var(--text-light);
+      max-width: 640px;
+      margin-bottom: 36px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 56px;
+    }
+
+    .hero-stats {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      background: rgba(16, 18, 24, 0.72);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      backdrop-filter: blur(14px);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .stat-item {
+      text-align: center;
+      padding: 4px 10px;
+      border-right: 1px solid var(--border-subtle);
+    }
+
+    .stat-item:last-child { border-right: none; }
+
+    .stat-value {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--gold-400);
+      line-height: 1.2;
+    }
+
+    .stat-label {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      margin-top: 4px;
+    }
+
+    /* ================= ABOUT US ================= */
+    .about {
+      background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .about-visual { position: relative; }
+
+    .about-img-main {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.65);
+      aspect-ratio: 4 / 3;
+    }
+
+    .about-img-main img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.7s ease;
+    }
+
+    .about-visual:hover .about-img-main img { transform: scale(1.04); }
+
+    .about-badge-card {
+      position: absolute;
+      bottom: -24px;
+      right: 24px;
+      background: rgba(12, 14, 20, 0.94);
+      border: 1px solid var(--gold-400);
+      border-radius: var(--radius-md);
+      padding: 18px 22px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.65), var(--gold-glow);
+    }
+
+    .about-badge-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--gold-gradient);
+      color: #09090b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .about-badge-card h4 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--text-white);
+    }
+
+    .about-badge-card p { font-size: 0.82rem; color: var(--gold-300); }
+
+    .about-content .section-title { text-align: left; margin-bottom: 20px; }
+    .about-text { color: var(--text-muted); font-size: 1.02rem; margin-bottom: 18px; }
+
+    .about-highlights {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin: 28px 0 34px;
+    }
+
+    .highlight-pill {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
+      transition: var(--transition);
+    }
+
+    .highlight-pill:hover {
+      border-color: var(--border-gold);
+      background: rgba(245, 197, 66, 0.06);
+    }
+
+    .highlight-pill svg { color: var(--gold-400); flex-shrink: 0; }
+    .highlight-pill span { font-size: 0.9rem; font-weight: 600; color: var(--text-white); }
+
+    /* ================= COURSES (CLEAN IMAGES, NO CAR/BLACK CORNER ICONS) ================= */
+    .courses { background: var(--bg-primary); }
+
+    .courses-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .course-card {
+      background: linear-gradient(180deg, rgba(22, 25, 34, 0.95) 0%, rgba(13, 15, 21, 0.98) 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .course-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--border-gold);
+      box-shadow: 0 24px 55px rgba(0, 0, 0, 0.65), 0 0 30px rgba(245, 197, 66, 0.14);
+    }
+
+    .course-media {
+      position: relative;
+      height: 205px;
+      overflow: hidden;
+    }
+
+    .course-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+      filter: brightness(0.86);
+    }
+
+    .course-card:hover .course-media img {
+      transform: scale(1.08);
+      filter: brightness(0.98);
+    }
+
+    .course-media-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 35%, rgba(13, 15, 21, 0.95) 100%);
+    }
+
+    .course-badge {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      padding: 5px 13px;
+      border-radius: 999px;
+      background: rgba(7, 8, 12, 0.85);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-300);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      backdrop-filter: blur(8px);
+    }
+
+    .course-body {
+      padding: 24px 26px 28px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .course-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.24rem;
+      font-weight: 800;
+      color: var(--text-white);
+      margin-bottom: 10px;
+    }
+
+    .course-desc { font-size: 0.93rem; color: var(--text-muted); margin-bottom: 18px; }
+
+    .course-features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .course-features li {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 0.87rem;
+      color: var(--text-light);
+    }
+
+    .course-features li svg { color: var(--gold-400); flex-shrink: 0; }
+
+    .course-cta {
+      margin-top: auto;
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: 12px;
+      background: rgba(245, 197, 66, 0.1);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-300);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .course-cta:hover {
+      background: var(--gold-gradient);
+      color: #09090b;
+      border-color: transparent;
+      box-shadow: var(--gold-glow);
+    }
+
+    /* ================= WHY CHOOSE US ================= */
+    .why-us {
+      background:
+        radial-gradient(circle at 50% 0%, rgba(245, 197, 66, 0.08), transparent 60%),
+        var(--bg-secondary);
+    }
+
+    .why-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+    }
+
+    .why-card {
+      flex: 1 1 320px;
+      max-width: 390px;
+      background: rgba(16, 19, 27, 0.86);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 34px 28px;
+      position: relative;
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    .why-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: var(--gold-gradient);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: var(--transition);
+    }
+
+    .why-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--border-gold);
+      box-shadow: 0 22px 45px rgba(0, 0, 0, 0.5);
+    }
+
+    .why-card:hover::before { transform: scaleX(1); }
+
+    .why-number {
+      position: absolute;
+      top: 20px;
+      right: 24px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 900;
+      color: rgba(245, 197, 66, 0.1);
+    }
+
+    .why-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 16px;
+      background: rgba(245, 197, 66, 0.12);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-400);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 22px;
+      transition: var(--transition);
+    }
+
+    .why-card:hover .why-icon {
+      background: var(--gold-gradient);
+      color: #09090b;
+      box-shadow: var(--gold-glow);
+    }
+
+    .why-card h3 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--text-white);
+      margin-bottom: 10px;
+    }
+
+    .why-card p { color: var(--text-muted); font-size: 0.94rem; }
+
+    /* ================= GALLERY ================= */
+    .gallery { background: var(--bg-primary); }
+
+    .gallery-filters {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+
+    .filter-btn {
+      padding: 10px 22px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--gold-gradient);
+      color: #09090b;
+      border-color: transparent;
+      box-shadow: var(--gold-glow);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .gallery-item {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      border: 1px solid var(--border-subtle);
+      cursor: pointer;
+      background: var(--bg-card);
+    }
+
+    .gallery-item.hidden { display: none; }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.65s ease;
+    }
+
+    .gallery-caption {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(5, 5, 7, 0.1) 20%, rgba(5, 5, 7, 0.92) 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 22px;
+      opacity: 0;
+      transition: var(--transition);
+    }
+
+    .gallery-item:hover img { transform: scale(1.08); }
+    .gallery-item:hover .gallery-caption { opacity: 1; }
+    .gallery-item:hover { border-color: var(--border-gold); }
+
+    .gallery-caption span {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--gold-400);
+      margin-bottom: 4px;
+    }
+
+    .gallery-caption h4 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-white);
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(3, 4, 7, 0.95);
+      backdrop-filter: blur(14px);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+
+    .lightbox.open { opacity: 1; pointer-events: all; }
+
+    .lightbox-box {
+      position: relative;
+      max-width: 960px;
+      width: 100%;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+
+    .lightbox-box img { width: 100%; max-height: 75vh; object-fit: cover; }
+    .lightbox-footer { padding: 16px 24px; }
+    .lightbox-title { font-family: 'Montserrat', sans-serif; font-weight: 700; color: var(--text-white); }
+
+    .lightbox-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: rgba(7, 8, 12, 0.85);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-300);
+      font-size: 1.35rem;
+      cursor: pointer;
+    }
+
+    /* ================= CONTACT US ================= */
+    .contact {
+      background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-void) 100%);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.12fr;
+      gap: 36px;
+      align-items: stretch;
+    }
+
+    .contact-info-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .info-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .info-card {
+      background: rgba(18, 21, 30, 0.9);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      transition: var(--transition);
+    }
+
+    .info-card.full-span { grid-column: 1 / -1; }
+    .info-card:hover { border-color: var(--border-gold); transform: translateY(-2px); }
+
+    .info-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: rgba(245, 197, 66, 0.12);
+      color: var(--gold-400);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+
+    .info-card h4 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--gold-300);
+      margin-bottom: 4px;
+    }
+
+    .info-card p, .info-card a {
+      font-size: 0.93rem;
+      color: var(--text-white);
+      font-weight: 500;
+      word-break: break-word;
+    }
+
+    /* Weekly Training Hours Card */
+    .hours-card {
+      background: rgba(18, 21, 30, 0.92);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+    }
+
+    .hours-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--gold-300);
+      margin-bottom: 14px;
+    }
+
+    .hours-header h4 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .hours-list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+    }
+
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.9rem;
+      padding-bottom: 7px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      color: var(--text-light);
+    }
+
+    .hours-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .hours-list li span:last-child { font-weight: 600; color: var(--gold-300); }
+    .hours-list li.closed span:last-child { color: #f87171; }
+
+    .whatsapp-banner {
+      background: linear-gradient(135deg, rgba(18, 140, 126, 0.22), rgba(37, 211, 102, 0.1));
+      border: 1px solid rgba(37, 211, 102, 0.38);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .whatsapp-banner h4 { font-family: 'Montserrat', sans-serif; font-size: 1rem; color: var(--text-white); }
+    .whatsapp-banner p { font-size: 0.86rem; color: var(--text-light); }
+
+    .map-box {
+      min-height: 240px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-gold);
+      position: relative;
+      background: var(--bg-card);
+    }
+
+    .map-box iframe {
+      width: 100%;
+      height: 250px;
+      border: 0;
+      filter: grayscale(20%) invert(90%) contrast(92%);
+    }
+
+    .map-open-btn {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(7, 8, 12, 0.9);
+      border: 1px solid var(--gold-400);
+      color: var(--gold-300);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+
+    .map-open-btn:hover { background: var(--gold-gradient); color: #09090b; }
+
+    .contact-form-card {
+      background: rgba(16, 19, 27, 0.92);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .contact-form-card h3 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text-white);
+      margin-bottom: 6px;
+    }
+
+    .contact-form-card > p { color: var(--text-muted); font-size: 0.94rem; margin-bottom: 26px; }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .form-group { display: flex; flex-direction: column; gap: 8px; }
+    .form-group.full { grid-column: 1 / -1; }
+
+    .form-group label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: var(--gold-300);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: rgba(7, 8, 12, 0.85);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-white);
+      font-size: 0.95rem;
+      transition: var(--transition);
+      outline: none;
+    }
+
+    .form-control:focus {
+      border-color: var(--gold-400);
+      box-shadow: 0 0 0 3px rgba(245, 197, 66, 0.16);
+    }
+
+    textarea.form-control { min-height: 120px; resize: vertical; }
+
+    .form-actions { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 14px; }
+    .form-actions .btn { flex: 1 1 200px; }
+
+    .form-status {
+      margin-top: 18px;
+      padding: 14px 18px;
+      border-radius: 12px;
+      display: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .form-status.success {
+      display: block;
+      background: rgba(37, 211, 102, 0.12);
+      border: 1px solid rgba(37, 211, 102, 0.45);
+      color: #86efac;
+    }
+
+    .form-status.error {
+      display: block;
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.45);
+      color: #fca5a5;
+    }
+
+    /* ================= FOOTER ================= */
+    .footer {
+      background: #040406;
+      border-top: 1px solid var(--border-gold);
+      padding: 70px 0 28px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 0.8fr 1fr 0.9fr;
+      gap: 40px;
+      margin-bottom: 48px;
+    }
+
+    .footer-brand { display: flex; flex-direction: column; gap: 16px; }
+    .footer-brand-top { display: flex; align-items: center; gap: 14px; }
+    .footer-brand-top .cmd-logo-frame { width: 62px; height: 62px; }
+    .footer-brand h3 { font-family: 'Cinzel', 'Montserrat', serif; font-size: 1.06rem; font-weight: 800; color: var(--text-white); }
+    .footer-brand p { color: var(--text-muted); font-size: 0.92rem; max-width: 340px; }
+
+    .footer-col h4 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--gold-400);
+      margin-bottom: 18px;
+    }
+
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 11px; }
+
+    .footer-links a {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .footer-links a:hover { color: var(--gold-300); transform: translateX(4px); }
+
+    .social-row { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    .social-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+    }
+
+    .social-icon:hover {
+      background: var(--gold-gradient);
+      color: #09090b;
+      border-color: transparent;
+      transform: translateY(-4px);
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Floating Quick Buttons */
+    .floating-actions {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 950;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .float-btn {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: none;
+      cursor: pointer;
+      transition: var(--transition);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55);
+    }
+
+    .float-wa { background: linear-gradient(135deg, #25d366 0%, #128c7e 100%); color: #ffffff; }
+    .float-wa:hover { transform: scale(1.1); }
+
+    .float-top {
+      background: rgba(16, 19, 27, 0.92);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-300);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+    }
+
+    .float-top.show { opacity: 1; pointer-events: all; transform: translateY(0); }
+
+    /* ================= ROTATING BORDER EMERALD & WHITE LOGIN/REGISTER ================= */
+    .auth-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 2500;
+      background: rgba(3, 10, 8, 0.82);
+      backdrop-filter: blur(14px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.35s ease;
+    }
+
+    .auth-modal-backdrop.open {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .auth-modal-container {
+      position: relative;
+      width: min(880px, 96vw);
+      transform: scale(0.95) translateY(16px);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .auth-modal-backdrop.open .auth-modal-container {
+      transform: scale(1) translateY(0);
+    }
+
+    .auth-modal-close {
+      position: absolute;
+      top: -14px;
+      right: -14px;
+      z-index: 20;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #ffffff;
+      color: var(--emerald-900);
+      border: 2px solid var(--emerald-500);
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      transition: var(--transition);
+    }
+
+    .auth-modal-close:hover {
+      background: var(--emerald-900);
+      color: #ffffff;
+      transform: rotate(90deg);
+    }
+
+    /* PURE CSS CONTINUOUS 360-DEGREE ROTATING CONIC-GRADIENT BORDER */
+    .auth-rotating-border {
+      position: relative;
+      border-radius: 22px;
+      padding: 3.5px;
+      background: conic-gradient(
+        from var(--auth-angle),
+        #022c22 0deg,
+        #059669 65deg,
+        #6ee7b7 120deg,
+        #ffffff 165deg,
+        #10b981 220deg,
+        #064e3b 295deg,
+        #022c22 360deg
+      );
+      animation: rotateAuthBorder 4s linear infinite;
+      box-shadow:
+        0 25px 65px rgba(2, 44, 34, 0.55),
+        0 0 42px rgba(16, 185, 129, 0.32);
+    }
+
+    @keyframes rotateAuthBorder {
+      from { --auth-angle: 0deg; }
+      to { --auth-angle: 360deg; }
+    }
+
+    .auth-card {
+      position: relative;
+      background: #ffffff;
+      border-radius: 19px;
+      overflow: hidden;
+      min-height: 540px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    /* Emerald Green Diagonal Split Section */
+    .auth-welcome-panel {
+      grid-column: 2;
+      grid-row: 1;
+      position: relative;
+      background: linear-gradient(150deg, #065f46 0%, #064e3b 50%, #022c22 100%);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 48px 42px 48px 72px;
+      clip-path: polygon(18% 0, 100% 0, 100% 100%, 0% 100%);
+      transition: clip-path 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: 2;
+    }
+
+    .auth-welcome-panel::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 75% 20%, rgba(110, 231, 183, 0.22), transparent 55%);
+      pointer-events: none;
+    }
+
+    .auth-welcome-content {
+      position: relative;
+      z-index: 1;
+      text-align: right;
+      max-width: 310px;
+    }
+
+    .auth-brand-chip {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(110, 231, 183, 0.45);
+      color: #d1fae5;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      margin-bottom: 18px;
+    }
+
+    .auth-welcome-content h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2rem;
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: 0.5px;
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+
+    .welcome-lead {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #a7f3d0;
+      margin-bottom: 10px;
+    }
+
+    .welcome-desc {
+      font-size: 0.92rem;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.86);
+    }
+
+    /* White Form Section */
+    .auth-form-panel {
+      grid-column: 1;
+      grid-row: 1;
+      position: relative;
+      background: #ffffff;
+      padding: 40px 38px 40px 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .auth-form {
+      width: 100%;
+      max-width: 340px;
+      display: none;
+      flex-direction: column;
+      animation: authFadeIn 0.4s ease forwards;
+    }
+
+    .auth-form.active {
+      display: flex;
+    }
+
+    @keyframes authFadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .auth-kicker {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--emerald-600);
+      margin-bottom: 4px;
+    }
+
+    .auth-heading {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.95rem;
+      font-weight: 800;
+      color: #064e3b;
+      margin-bottom: 22px;
+    }
+
+    .auth-input-group {
+      margin-bottom: 15px;
+    }
+
+    .auth-input-group label {
+      display: block;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #1f2937;
+      margin-bottom: 6px;
+    }
+
+    .auth-input-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .auth-input-icon {
+      position: absolute;
+      left: 13px;
+      color: #059669;
+      display: flex;
+      align-items: center;
+      pointer-events: none;
+    }
+
+    .auth-input-wrap input {
+      width: 100%;
+      padding: 12px 42px 12px 40px;
+      border-radius: 10px;
+      border: 1.5px solid #d1d5db;
+      background: #f9fafb;
+      color: #111827;
+      font-size: 0.92rem;
+      outline: none;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+    }
+
+    .auth-input-wrap input:hover {
+      border-color: #6ee7b7;
+      background: #ffffff;
+    }
+
+    .auth-input-wrap input:focus {
+      border-color: #059669;
+      background: #ffffff;
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.18);
+    }
+
+    .toggle-password {
+      position: absolute;
+      right: 11px;
+      background: transparent;
+      border: none;
+      color: #6b7280;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      padding: 4px;
+      transition: color 0.2s ease;
+    }
+
+    .toggle-password:hover,
+    .toggle-password.visible {
+      color: #059669;
+    }
+
+    .auth-feedback {
+      display: none;
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .auth-feedback.error {
+      display: block;
+      background: #fef2f2;
+      color: #b91c1c;
+      border: 1px solid #fecaca;
+    }
+
+    .auth-feedback.success {
+      display: block;
+      background: #ecfdf5;
+      color: #065f46;
+      border: 1px solid #a7f3d0;
+    }
+
+    .auth-submit-btn {
+      margin-top: 4px;
+      width: 100%;
+      padding: 13px 20px;
+      border: none;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #059669 0%, #064e3b 100%);
+      color: #ffffff;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(6, 78, 59, 0.28);
+      transition: var(--transition);
+    }
+
+    .auth-submit-btn:hover {
+      transform: translateY(-2px);
+      background: linear-gradient(135deg, #10b981 0%, #047857 100%);
+      box-shadow: 0 14px 28px rgba(5, 150, 105, 0.38);
+    }
+
+    .auth-switch-text {
+      margin-top: 16px;
+      text-align: center;
+      font-size: 0.86rem;
+      color: #4b5563;
+    }
+
+    .auth-switch-link {
+      background: none;
+      border: none;
+      color: #059669;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.86rem;
+      margin-left: 4px;
+      text-decoration: underline;
+    }
+
+    .auth-switch-link:hover { color: #064e3b; }
+
+    /* Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 1024px) {
+      .courses-grid { grid-template-columns: repeat(2, 1fr); }
+      .about-grid { grid-template-columns: 1fr; gap: 46px; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 860px) {
+      .nav-links, .nav-cta, .nav-login-btn { display: none; }
+      .hamburger { display: flex; }
+      .hero-stats { grid-template-columns: repeat(2, 1fr); gap: 18px; }
+      .stat-item { border-right: none; border-bottom: 1px solid var(--border-subtle); padding-bottom: 14px; }
+      .stat-item:nth-last-child(-n+2) { border-bottom: none; padding-bottom: 4px; }
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+
+      /* Responsive Auth Card Stack */
+      .auth-card {
+        grid-template-columns: 1fr;
+        min-height: auto;
+      }
+
+      .auth-welcome-panel {
+        grid-column: 1;
+        grid-row: 1;
+        clip-path: polygon(0 0, 100% 0, 100% 88%, 0 100%);
+        padding: 30px 24px 38px;
+      }
+
+      .auth-welcome-content {
+        text-align: center;
+        max-width: 100%;
+      }
+
+      .auth-welcome-content h2 { font-size: 1.55rem; }
+
+      .auth-form-panel {
+        grid-column: 1;
+        grid-row: 2;
+        padding: 26px 22px 32px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      section { padding: 74px 0; }
+      .courses-grid, .gallery-grid, .info-cards, .form-grid, .about-highlights, .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .about-badge-card { position: static; margin-top: 16px; }
+      .contact-form-card { padding: 26px 20px; }
+      .brand-sub { display: none; }
+      .auth-modal-close { top: 8px; right: 8px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= NAVIGATION ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="City Motors Driving Training School Home">
+        <div class="cmd-logo-frame">
+          <img
+            src="https://raw.githubusercontent.com/automaticmanagerpk-sys/cmd-car/main/City%20Motors%20Driving%20Training%20School.png"
+            alt="City Motors Driving Training School (CMD) Official Logo"
+            class="cmd-logo-img"
+          />
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">CITY MOTORS</span>
+          <span class="brand-sub">Driving Training School (CMD)</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="user-session-pill" id="userSessionPill" hidden>
+          <span class="session-dot"></span>
+          <span id="sessionUsername">Student</span>
+          <button type="button" class="session-logout-btn" id="logoutBtn" title="Sign Out">Logout</button>
+        </div>
+        <button type="button" class="btn btn-outline nav-login-btn" id="openAuthBtn">Login</button>
+        <a href="#contact" class="btn btn-gold nav-cta">Enroll Now</a>
+        <button class="hamburger" id="menuToggle" aria-label="Open Navigation Menu" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#home" class="mobile-link">Home</a>
+    <a href="#about" class="mobile-link">About Us</a>
+    <a href="#courses" class="mobile-link">Courses</a>
+    <a href="#gallery" class="mobile-link">Gallery</a>
+    <a href="#contact" class="mobile-link">Contact Us</a>
+    <button type="button" class="btn btn-outline mobile-link" id="mobileAuthBtn">Login / Register</button>
+    <a href="#contact" class="btn btn-gold mobile-link">Enroll Now</a>
+  </div>
+
+  <!-- ================= HOMEPAGE / HERO ================= -->
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img
+          src="https://images.unsplash.com/photo-1579042762943-c23245303065?auto=format&fit=crop&w=1920&q=80"
+          alt="Professional driving training inside a modern vehicle"
+        />
+      </div>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <div class="hero-logo-wrap">
+          <div class="hero-logo-ring">
+            <div class="cmd-logo-frame">
+              <img
+                src="https://raw.githubusercontent.com/automaticmanagerpk-sys/cmd-car/main/City%20Motors%20Driving%20Training%20School.png"
+                alt="City Motors Driving Training School (CMD) Official Logo"
+                class="cmd-logo-img"
+              />
+            </div>
+          </div>
+          <div class="hero-school-pill">
+            City Motors Driving Training School (CMD)
+          </div>
+        </div>
+
+        <h1 class="hero-title">
+          LEARN TO DRIVE <span class="gold-text">WITH CONFIDENCE</span>
+        </h1>
+        <p class="hero-subtitle">
+          Professional Driving Training for Everyone.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#courses" class="btn btn-gold">
+            Get Started
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-outline">Contact Us</a>
+          <button type="button" class="btn btn-outline" id="heroAuthBtn">Student Portal Login</button>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-value">100%</div>
+            <div class="stat-label">Dual-Control Safety Fleet</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">Manual &amp; Auto</div>
+            <div class="stat-label">Modern Training Vehicles</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">1-on-1</div>
+            <div class="stat-label">Certified Instructors</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">5.0 ★</div>
+            <div class="stat-label">Trusted in Quetta</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT US ================= -->
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="about-img-main">
+            <img
+              src="https://images.unsplash.com/photo-1670010761840-62efe317668e?auto=format&fit=crop&w=1400&q=80"
+              alt="Luxury modern car interior and steering wheel at City Motors Driving Training School"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-badge-card">
+            <div class="about-badge-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 12 11 14 15 10"></polyline>
+              </svg>
+            </div>
+            <div>
+              <h4>Certified Excellence</h4>
+              <p>Safety-First Road Education</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <div class="section-tag">About CMD</div>
+          <h2 class="section-title">
+            Setting the Gold Standard in <span class="gold-text">Driving Education</span>
+          </h2>
+          <p class="about-text">
+            <strong>City Motors Driving Training School (CMD)</strong> on Zarghun Road, Quetta is a premier driving academy committed to shaping skilled, calm, and responsible drivers. Whether you are touching the steering wheel for the first time or refining urban and highway skills, our structured curriculum meets international safety standards.
+          </p>
+          <p class="about-text">
+            With well-maintained dual-control manual and automatic vehicles, patient certified instructors, and real-world traffic practice, we build genuine confidence behind the wheel.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-pill">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Dual-Control Training Cars</span>
+            </div>
+            <div class="highlight-pill">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Defensive Driving Focus</span>
+            </div>
+            <div class="highlight-pill">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Theory &amp; Road Sign Mastery</span>
+            </div>
+            <div class="highlight-pill">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Personalized 1-on-1 Pace</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-gold">Book Your Assessment</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OUR COURSES ================= -->
+    <section class="courses" id="courses">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">Our Programs</div>
+          <h2 class="section-title">
+            Tailored Driving <span class="gold-text">Training Courses</span>
+          </h2>
+          <p class="section-subtitle">
+            Structured, practical programs designed for beginners, licensed refresher learners, and aspiring professional drivers.
+          </p>
+        </div>
+
+        <div class="courses-grid">
+          <!-- Course 1 -->
+          <article class="course-card reveal">
+            <div class="course-media">
+              <img src="https://images.unsplash.com/photo-1634539990685-4d7241a89bad?auto=format&fit=crop&w=900&q=80" alt="Beginner Driving Course vehicle" loading="lazy" />
+              <div class="course-media-overlay"></div>
+              <span class="course-badge">Most Popular</span>
+            </div>
+            <div class="course-body">
+              <h3 class="course-title">Beginner Driving Course</h3>
+              <p class="course-desc">Step-by-step foundation from cockpit orientation to confident city street navigation.</p>
+              <ul class="course-features">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Vehicle controls &amp; mirror calibration</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Smooth acceleration, braking &amp; turns</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Road signs &amp; traffic light discipline</li>
+              </ul>
+              <button class="course-cta" data-course="Beginner Driving Course">Enroll in Course &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Course 2 -->
+          <article class="course-card reveal">
+            <div class="course-media">
+              <img src="https://images.unsplash.com/photo-1765171103239-b4ce1f941910?auto=format&fit=crop&w=900&q=80" alt="Professional Driving Training luxury sedan" loading="lazy" />
+              <div class="course-media-overlay"></div>
+              <span class="course-badge">Advanced Mastery</span>
+            </div>
+            <div class="course-body">
+              <h3 class="course-title">Professional Driving Training</h3>
+              <p class="course-desc">Precision control for busy highways, night driving, overtaking, and executive chauffeur standards.</p>
+              <ul class="course-features">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Highway merging &amp; lane discipline</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Night &amp; adverse weather handling</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Hazard anticipation &amp; smooth braking</li>
+              </ul>
+              <button class="course-cta" data-course="Professional Driving Training">Enroll in Course &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Course 3 -->
+          <article class="course-card reveal">
+            <div class="course-media">
+              <img src="https://images.unsplash.com/photo-1562618817-253b06cf2b6e?auto=format&fit=crop&w=900&q=80" alt="Manual Car Training driver cockpit" loading="lazy" />
+              <div class="course-media-overlay"></div>
+              <span class="course-badge">Stick Shift</span>
+            </div>
+            <div class="course-body">
+              <h3 class="course-title">Manual Car Training</h3>
+              <p class="course-desc">Master clutch control, smooth gear shifting, and hill starts without stalling in traffic.</p>
+              <ul class="course-features">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Clutch biting-point precision</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Uphill start &amp; handbrake control</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Downshifting &amp; engine braking</li>
+              </ul>
+              <button class="course-cta" data-course="Manual Car Training">Enroll in Course &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Course 4 -->
+          <article class="course-card reveal">
+            <div class="course-media">
+              <img src="https://images.unsplash.com/photo-1529430054766-e3f55df589d4?auto=format&fit=crop&w=900&q=80" alt="Automatic Car Training steering view" loading="lazy" />
+              <div class="course-media-overlay"></div>
+              <span class="course-badge">Stress-Free</span>
+            </div>
+            <div class="course-body">
+              <h3 class="course-title">Automatic Car Training</h3>
+              <p class="course-desc">Focus 100% on steering accuracy, traffic judgment, and smooth urban mobility in modern automatics.</p>
+              <ul class="course-features">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> PRNDL selector &amp; creep control</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Heavy city traffic navigation</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Smooth pedal &amp; speed modulation</li>
+              </ul>
+              <button class="course-cta" data-course="Automatic Car Training">Enroll in Course &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Course 5 -->
+          <article class="course-card reveal">
+            <div class="course-media">
+              <img src="https://images.unsplash.com/photo-1796704552133-df309bf7c8e8?auto=format&fit=crop&w=900&q=80" alt="Road Safety Training night street" loading="lazy" />
+              <div class="course-media-overlay"></div>
+              <span class="course-badge">Defensive Skills</span>
+            </div>
+            <div class="course-body">
+              <h3 class="course-title">Road Safety Training</h3>
+              <p class="course-desc">Comprehensive traffic law awareness, defensive reaction habits, and accident prevention strategies.</p>
+              <ul class="course-features">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Safe following distances &amp; blind spots</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Emergency braking &amp; lane recovery</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Pedestrian &amp; intersection safety</li>
+              </ul>
+              <button class="course-cta" data-course="Road Safety Training">Enroll in Course &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Course 6 -->
+          <article class="course-card reveal">
+            <div class="course-media">
+              <img src="https://images.unsplash.com/photo-1599594794557-9578373d03d3?auto=format&fit=crop&w=900&q=80" alt="Parking and Reverse Training car" loading="lazy" />
+              <div class="course-media-overlay"></div>
+              <span class="course-badge">Precision</span>
+            </div>
+            <div class="course-body">
+              <h3 class="course-title">Parking &amp; Reverse Training</h3>
+              <p class="course-desc">Conquer tight spaces effortlessly with reliable visual reference points and mirror mastery.</p>
+              <ul class="course-features">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Parallel &amp; angled bay parking</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Reverse garage &amp; tight-alley maneuvers</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> 3-point turns &amp; spatial judgment</li>
+              </ul>
+              <button class="course-cta" data-course="Parking & Reverse Training">Enroll in Course &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHY CHOOSE US ================= -->
+    <section class="why-us" id="why-us">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">Why CMD</div>
+          <h2 class="section-title">
+            Why Drivers Trust <span class="gold-text">City Motors</span>
+          </h2>
+          <p class="section-subtitle">
+            Every lesson is engineered around safety, real-world skill retention, and unwavering instructor support.
+          </p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card reveal">
+            <span class="why-number">01</span>
+            <div class="why-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2l3 6 6.5 1-4.7 4.6 1.1 6.4L12 17l-5.9 3 1.1-6.4L2.5 9 9 8z"></path>
+              </svg>
+            </div>
+            <h3>Professional Training</h3>
+            <p>Structured international-grade modules covering vehicle mechanics, traffic etiquette, and test-ready precision.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <span class="why-number">02</span>
+            <div class="why-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>Experienced Instructors</h3>
+            <p>Calm, vetted, and patient driving mentors trained to replace anxiety with steady confidence from day one.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <span class="why-number">03</span>
+            <div class="why-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9"></circle>
+                <circle cx="12" cy="12" r="2.5"></circle>
+                <line x1="12" y1="3" x2="12" y2="9.5"></line>
+                <line x1="4.2" y1="16.5" x2="9.8" y2="13.2"></line>
+                <line x1="19.8" y1="16.5" x2="14.2" y2="13.2"></line>
+              </svg>
+            </div>
+            <h3>Practical Driving Lessons</h3>
+            <p>Hands-on road hours in real city streets, roundabouts, intersections, and dedicated parking bays.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <span class="why-number">04</span>
+            <div class="why-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 12 11 14 15 10"></polyline>
+              </svg>
+            </div>
+            <h3>Safe Driving Education</h3>
+            <p>Dual-brake training vehicles and defensive hazard-perception coaching keep every session protected.</p>
+          </div>
+
+          <div class="why-card reveal">
+            <span class="why-number">05</span>
+            <div class="why-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <h3>Flexible Training Programs</h3>
+            <p>Morning, afternoon, and evening sessions (8 AM – 8 PM) across open academy days to fit your routine.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">School Gallery</div>
+          <h2 class="section-title">
+            Inside <span class="gold-text">City Motors Academy</span>
+          </h2>
+          <p class="section-subtitle">
+            Explore our modern training fleet, cockpit sessions, and real-world practical driving instruction.
+          </p>
+        </div>
+
+        <div class="gallery-filters reveal">
+          <button class="filter-btn active" data-filter="all">All Photos</button>
+          <button class="filter-btn" data-filter="fleet">Training Fleet</button>
+          <button class="filter-btn" data-filter="lessons">Driving Lessons</button>
+          <button class="filter-btn" data-filter="parking">Parking &amp; Control</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <div class="gallery-item reveal" data-category="fleet">
+            <img src="https://images.unsplash.com/photo-1634539990685-4d7241a89bad?auto=format&fit=crop&w=1000&q=80" alt="Dedicated CMD Driving School Training Car" loading="lazy" />
+            <div class="gallery-caption">
+              <span>Training Fleet</span>
+              <h4>Dedicated Dual-Control Training Car</h4>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal" data-category="lessons">
+            <img src="https://images.unsplash.com/photo-1579042762943-c23245303065?auto=format&fit=crop&w=1000&q=80" alt="One-on-One Steering Technique Lesson" loading="lazy" />
+            <div class="gallery-caption">
+              <span>Driving Lessons</span>
+              <h4>Hands-On Steering &amp; Road Focus</h4>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal" data-category="fleet">
+            <img src="https://images.unsplash.com/photo-1765171103239-b4ce1f941910?auto=format&fit=crop&w=1000&q=80" alt="Executive Black Sedan Fleet" loading="lazy" />
+            <div class="gallery-caption">
+              <span>Training Fleet</span>
+              <h4>Executive Automatic Training Sedan</h4>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal" data-category="lessons">
+            <img src="https://images.unsplash.com/photo-1670010761840-62efe317668e?auto=format&fit=crop&w=1000&q=80" alt="Modern Dashboard and Cockpit Familiarization" loading="lazy" />
+            <div class="gallery-caption">
+              <span>Driving Lessons</span>
+              <h4>Cockpit &amp; Instrument Mastery</h4>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal" data-category="parking">
+            <img src="https://images.unsplash.com/photo-1599594794557-9578373d03d3?auto=format&fit=crop&w=1000&q=80" alt="Precision Parking Zone Practice" loading="lazy" />
+            <div class="gallery-caption">
+              <span>Parking &amp; Control</span>
+              <h4>Precision Bay &amp; Reverse Parking</h4>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal" data-category="lessons">
+            <img src="https://images.unsplash.com/photo-1562618817-253b06cf2b6e?auto=format&fit=crop&w=1000&q=80" alt="Night Driving and Highway Practice" loading="lazy" />
+            <div class="gallery-caption">
+              <span>Driving Lessons</span>
+              <h4>Night Visibility &amp; Highway Control</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT US ================= -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">Get In Touch</div>
+          <h2 class="section-title">
+            Start Your Driving <span class="gold-text">Journey Today</span>
+          </h2>
+          <p class="section-subtitle">
+            Visit us at Zarghun Road, Quetta or reach out via Phone or WhatsApp to book your driving course.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Contact Details, Hours, WhatsApp & Map -->
+          <div class="contact-info-panel reveal">
+            <div class="info-cards">
+              <div class="info-card">
+                <div class="info-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <h4>Phone &amp; WhatsApp</h4>
+                <a href="tel:+923343533979" id="displayPhone">+92 334 3533979</a>
+              </div>
+
+              <div class="info-card">
+                <div class="info-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <h4>Email Address</h4>
+                <a href="mailto:info@citymotorsdriving.com" id="displayEmail">info@citymotorsdriving.com</a>
+              </div>
+
+              <div class="info-card full-span">
+                <div class="info-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <h4>Academy Location</h4>
+                <p id="displayAddress">Zarghun Road, Quetta, 87300, Pakistan</p>
+              </div>
+            </div>
+
+            <!-- Weekly Schedule Card -->
+            <div class="hours-card">
+              <div class="hours-header">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                <h4>Training Schedule</h4>
+              </div>
+              <ul class="hours-list">
+                <li class="closed"><span>Sunday</span><span>Closed</span></li>
+                <li><span>Monday</span><span>8:00 AM – 8:00 PM</span></li>
+                <li><span>Tuesday</span><span>8:00 AM – 8:00 PM</span></li>
+                <li><span>Wednesday</span><span>8:00 AM – 8:00 PM</span></li>
+                <li class="closed"><span>Thursday</span><span>Closed</span></li>
+                <li><span>Friday</span><span>8:00 AM – 8:00 PM</span></li>
+                <li><span>Saturday</span><span>8:00 AM – 8:00 PM</span></li>
+              </ul>
+            </div>
+
+            <div class="whatsapp-banner">
+              <div>
+                <h4>Instant WhatsApp Admission Desk</h4>
+                <p>Chat directly on +92 334 3533979 for fees &amp; open slots.</p>
+              </div>
+              <a
+                href="https://wa.me/923343533979?text=Hello%20City%20Motors%20Driving%20Training%20School%20(CMD)%2C%20I%20would%20like%20to%20inquire%20about%20driving%20courses."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp"
+                id="whatsappDirectBtn"
+              >
+                WhatsApp Us
+              </a>
+            </div>
+
+            <div class="map-box">
+              <iframe
+                id="googleMapFrame"
+                title="City Motors Driving Training School Zarghun Road Quetta Map"
+                src="https://maps.google.com/maps?q=City%20Motors%20Driving%20Training%20School%20Zarghun%20Road%20Quetta&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+              <a
+                href="https://share.google/DUy81gvp3pj7FAFJP"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="map-open-btn"
+              >
+                Open in Google Maps &nearr;
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Contact & Enrollment Form -->
+          <div class="contact-form-card reveal">
+            <h3>Book Your Driving Lesson</h3>
+            <p>Fill out the form and our coordinator will confirm your preferred training slot.</p>
+
+            <form id="contactForm" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="fullName">Full Name *</label>
+                  <input type="text" id="fullName" class="form-control" placeholder="Enter your full name" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="phone">Phone / WhatsApp *</label>
+                  <input type="tel" id="phone" class="form-control" placeholder="+92 334 3533979" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" class="form-control" placeholder="you@example.com" />
+                </div>
+
+                <div class="form-group">
+                  <label for="courseSelect">Select Course *</label>
+                  <select id="courseSelect" class="form-control" required>
+                    <option value="">-- Choose a Course --</option>
+                    <option value="Beginner Driving Course">Beginner Driving Course</option>
+                    <option value="Professional Driving Training">Professional Driving Training</option>
+                    <option value="Manual Car Training">Manual Car Training</option>
+                    <option value="Automatic Car Training">Automatic Car Training</option>
+                    <option value="Road Safety Training">Road Safety Training</option>
+                    <option value="Parking & Reverse Training">Parking &amp; Reverse Training</option>
+                  </select>
+                </div>
+
+                <div class="form-group full">
+                  <label for="message">Preferred Schedule / Message</label>
+                  <textarea id="message" class="form-control" placeholder="Let us know your preferred day (Mon–Wed, Fri–Sat) and time (8 AM – 8 PM)..."></textarea>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-gold">Submit Inquiry</button>
+                <button type="button" class="btn btn-whatsapp" id="sendFormWhatsApp">Send via WhatsApp</button>
+              </div>
+
+              <div class="form-status" id="formStatus" role="alert"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-top">
+            <div class="cmd-logo-frame">
+              <img
+                src="https://raw.githubusercontent.com/automaticmanagerpk-sys/cmd-car/main/City%20Motors%20Driving%20Training%20School.png"
+                alt="City Motors Driving Training School (CMD) Official Logo"
+                class="cmd-logo-img"
+              />
+            </div>
+            <h3>CITY MOTORS DRIVING<br />TRAINING SCHOOL (CMD)</h3>
+          </div>
+          <p>
+            Empowering every learner in Quetta with precision vehicle control, defensive road awareness, and lasting driving confidence.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#login" id="footerAuthLink">Student Login</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul class="footer-links">
+            <li>
+              <a href="tel:+923343533979">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>+92 334 3533979</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:info@citymotorsdriving.com">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <span>info@citymotorsdriving.com</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://share.google/DUy81gvp3pj7FAFJP" target="_blank" rel="noopener noreferrer">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Zarghun Road, Quetta</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect With CMD</h4>
+          <div class="social-row">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4L15.9 12l-6.3 3.6z"/></svg>
+            </a>
+            <a href="https://wa.me/923343533979" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.33.16 11.9c0 2.1.55 4.14 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="yearNow"></span> City Motors Driving Training School (CMD). All Rights Reserved.</p>
+        <p>Zarghun Road, Quetta &bull; +92 334 3533979</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= ROTATING BORDER LOGIN & REGISTER MODAL ================= -->
+  <div class="auth-modal-backdrop" id="authModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="authModalHeading">
+    <div class="auth-modal-container">
+      <button type="button" class="auth-modal-close" id="closeAuthBtn" aria-label="Close Login Window">&times;</button>
+
+      <!-- Pure CSS Rotating Conic-Gradient Emerald Border Wrapper -->
+      <div class="auth-rotating-border">
+        <div class="auth-card" id="authCard">
+          <!-- Diagonal Emerald Green Welcome Panel -->
+          <div class="auth-welcome-panel">
+            <div class="auth-welcome-content">
+              <div class="auth-brand-chip">CMD PORTAL</div>
+              <h2 id="welcomeTitle">WELCOME BACK!</h2>
+              <p class="welcome-lead" id="welcomeLead">Welcome to our platform.</p>
+              <p class="welcome-desc" id="welcomeDesc">
+                Sign in to access your account and explore everything we offer.
+              </p>
+            </div>
+          </div>
+
+          <!-- White Form Panel -->
+          <div class="auth-form-panel">
+            <!-- SIGN IN SCREEN -->
+            <form class="auth-form auth-form-signin active" id="loginForm" novalidate>
+              <span class="auth-kicker">WELCOME BACK</span>
+              <h2 class="auth-heading" id="authModalHeading">Sign In</h2>
+
+              <div class="auth-input-group">
+                <label for="loginUsername">Username</label>
+                <div class="auth-input-wrap">
+                  <span class="auth-input-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                      <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                  </span>
+                  <input type="text" id="loginUsername" placeholder="Enter your username" autocomplete="username" required />
+                </div>
+              </div>
+
+              <div class="auth-input-group">
+                <label for="loginPassword">Password</label>
+                <div class="auth-input-wrap">
+                  <span class="auth-input-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                  </span>
+                  <input type="password" id="loginPassword" placeholder="Enter your password" autocomplete="current-password" required />
+                  <button type="button" class="toggle-password" data-target="loginPassword" aria-label="Show or hide password">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="auth-feedback" id="loginFeedback" role="alert"></div>
+
+              <button type="submit" class="auth-submit-btn">Login</button>
+
+              <p class="auth-switch-text">
+                Don't have an account?
+                <button type="button" class="auth-switch-link" id="goToRegister">Register</button>
+              </p>
+            </form>
+
+            <!-- REGISTER SCREEN -->
+            <form class="auth-form auth-form-register" id="registerForm" novalidate>
+              <span class="auth-kicker">CREATE ACCOUNT</span>
+              <h2 class="auth-heading">Register</h2>
+
+              <div class="auth-input-group">
+                <label for="regUsername">Username</label>
+                <div class="auth-input-wrap">
+                  <span class="auth-input-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                      <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                  </span>
+                  <input type="text" id="regUsername" placeholder="Choose a username" autocomplete="username" required />
+                </div>
+              </div>
+
+              <div class="auth-input-group">
+                <label for="regEmail">Email Address</label>
+                <div class="auth-input-wrap">
+                  <span class="auth-input-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                  </span>
+                  <input type="email" id="regEmail" placeholder="you@example.com" autocomplete="email" required />
+                </div>
+              </div>
+
+              <div class="auth-input-group">
+                <label for="regPassword">Password</label>
+                <div class="auth-input-wrap">
+                  <span class="auth-input-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                  </span>
+                  <input type="password" id="regPassword" placeholder="Minimum 6 characters" autocomplete="new-password" required />
+                  <button type="button" class="toggle-password" data-target="regPassword" aria-label="Show or hide password">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="auth-input-group">
+                <label for="regConfirmPassword">Confirm Password</label>
+                <div class="auth-input-wrap">
+                  <span class="auth-input-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                  </span>
+                  <input type="password" id="regConfirmPassword" placeholder="Re-enter password" autocomplete="new-password" required />
+                  <button type="button" class="toggle-password" data-target="regConfirmPassword" aria-label="Show or hide confirm password">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="auth-feedback" id="registerFeedback" role="alert"></div>
+
+              <button type="submit" class="auth-submit-btn">REGISTER</button>
+
+              <p class="auth-switch-text">
+                Already have an account?
+                <button type="button" class="auth-switch-link" id="goToSignIn">Sign In</button>
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-box">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close Image Preview">&times;</button>
+      <img src="" alt="Gallery Preview" id="lightboxImg" />
+      <div class="lightbox-footer">
+        <span class="lightbox-title" id="lightboxTitle"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Quick Buttons -->
+  <div class="floating-actions">
+    <button class="float-btn float-top" id="backToTop" aria-label="Back to top">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+    <a
+      href="https://wa.me/923343533979?text=Hello%20CMD%2C%20I%20want%20to%20enroll%20in%20driving%20training."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="float-btn float-wa"
+      id="floatingWaBtn"
+      aria-label="Chat on WhatsApp"
+    >
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.33.16 11.9c0 2.1.55 4.14 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.78h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.23c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.45-4.44 9.87-9.89 9.87zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg>
+    </a>
+  </div>
+
+  <!-- ================= JAVASCRIPT ================= -->
+  <script>
+    const CMD_CONFIG = {
+      PHONE_DISPLAY: "+92 334 3533979",
+      PHONE_TEL: "+923343533979",
+      WHATSAPP_NUMBER: "923343533979",
+      EMAIL: "info@citymotorsdriving.com",
+      ADDRESS: "Zarghun Road, Quetta, 87300, Pakistan",
+      MAP_SHARE_URL: "https://share.google/DUy81gvp3pj7FAFJP",
+      AUTH_API_ENDPOINT: null
+    };
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const yearEl = document.getElementById("yearNow");
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      initNavbarAndScroll();
+      initCourseEnrollmentLinks();
+      initGalleryFiltersAndLightbox();
+      initContactForm();
+      initAuthSystem();
+    });
+
+    /* ================= NAVBAR, MOBILE MENU & SCROLL REVEAL ================= */
+    function initNavbarAndScroll() {
+      const navbar = document.getElementById("navbar");
+      const backToTop = document.getElementById("backToTop");
+      const sections = document.querySelectorAll("section[id]");
+      const navAnchors = document.querySelectorAll(".nav-links a");
+
+      window.addEventListener("scroll", () => {
+        const y = window.scrollY;
+        navbar.classList.toggle("scrolled", y > 40);
+        backToTop.classList.toggle("show", y > 500);
+
+        let currentId = "home";
+        sections.forEach((sec) => {
+          if (y >= sec.offsetTop - 160) currentId = sec.getAttribute("id");
+        });
+
+        navAnchors.forEach((a) => {
+          a.classList.toggle("active", a.getAttribute("href") === `#${currentId}`);
+        });
+      });
+
+      backToTop.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      const menuToggle = document.getElementById("menuToggle");
+      const mobileMenu = document.getElementById("mobileMenu");
+      const mobileLinks = document.querySelectorAll(".mobile-link");
+
+      window.toggleMobileMenu = function (forceState) {
+        const isOpen =
+          typeof forceState === "boolean"
+            ? forceState
+            : !mobileMenu.classList.contains("open");
+        mobileMenu.classList.toggle("open", isOpen);
+        mobileMenu.setAttribute("aria-hidden", String(!isOpen));
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+        document.body.style.overflow = isOpen ? "hidden" : "";
+      };
+
+      menuToggle.addEventListener("click", () => window.toggleMobileMenu());
+      mobileLinks.forEach((link) => {
+        link.addEventListener("click", () => window.toggleMobileMenu(false));
+      });
+
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+
+      document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));
+    }
+
+    /* ================= COURSE ENROLLMENT SHORTCUT ================= */
+    function initCourseEnrollmentLinks() {
+      document.querySelectorAll(".course-cta").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const selectedCourse = btn.getAttribute("data-course");
+          const selectEl = document.getElementById("courseSelect");
+          selectEl.value = selectedCourse;
+          document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+          setTimeout(() => document.getElementById("fullName").focus(), 550);
+        });
+      });
+    }
+
+    /* ================= GALLERY FILTER & LIGHTBOX ================= */
+    function initGalleryFiltersAndLightbox() {
+      const filterButtons = document.querySelectorAll(".filter-btn");
+      const galleryItems = document.querySelectorAll(".gallery-item");
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterButtons.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          const filter = btn.getAttribute("data-filter");
+
+          galleryItems.forEach((item) => {
+            const cat = item.getAttribute("data-category");
+            item.classList.toggle("hidden", filter !== "all" && cat !== filter);
+          });
+        });
+      });
+
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightboxImg");
+      const lightboxTitle = document.getElementById("lightboxTitle");
+      const lightboxClose = document.getElementById("lightboxClose");
+
+      galleryItems.forEach((item) => {
+        item.addEventListener("click", () => {
+          const img = item.querySelector("img");
+          lightboxImg.src = img.src;
+          lightboxImg.alt = img.alt;
+          lightboxTitle.textContent = item.querySelector("h4").textContent;
+          lightbox.classList.add("open");
+          lightbox.setAttribute("aria-hidden", "false");
+        });
+      });
+
+      function closeLightbox() {
+        lightbox.classList.remove("open");
+        lightbox.setAttribute("aria-hidden", "true");
+      }
+
+      lightboxClose.addEventListener("click", closeLightbox);
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeLightbox();
+          if (window.toggleMobileMenu) window.toggleMobileMenu(false);
+        }
+      });
+    }
+
+    /* ================= CONTACT FORM & WHATSAPP ================= */
+    function initContactForm() {
+      const contactForm = document.getElementById("contactForm");
+      const formStatus = document.getElementById("formStatus");
+      const sendFormWhatsApp = document.getElementById("sendFormWhatsApp");
+
+      function getValidatedFormData() {
+        const name = document.getElementById("fullName").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const course = document.getElementById("courseSelect").value;
+        const message = document.getElementById("message").value.trim();
+
+        if (!name || !phone || !course) {
+          formStatus.className = "form-status error";
+          formStatus.textContent =
+            "Please fill in your Full Name, Phone / WhatsApp number, and select a Course.";
+          return null;
+        }
+
+        if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          formStatus.className = "form-status error";
+          formStatus.textContent = "Please enter a valid email address.";
+          return null;
+        }
+
+        return { name, phone, email, course, message };
+      }
+
+      contactForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const data = getValidatedFormData();
+        if (!data) return;
+
+        formStatus.className = "form-status success";
+        formStatus.innerHTML = `Thank you, <strong>${escapeHtml(
+          data.name
+        )}</strong>! Your inquiry for <strong>${escapeHtml(
+          data.course
+        )}</strong> has been received. Our CMD coordinator will contact you at <strong>${escapeHtml(
+          data.phone
+        )}</strong>.`;
+        contactForm.reset();
+      });
+
+      sendFormWhatsApp.addEventListener("click", () => {
+        const data = getValidatedFormData();
+        if (!data) return;
+
+        const text = [
+          "Hello City Motors Driving Training School (CMD),",
+          `Name: ${data.name}`,
+          `Phone: ${data.phone}`,
+          data.email ? `Email: ${data.email}` : null,
+          `Course: ${data.course}`,
+          data.message ? `Message: ${data.message}` : null
+        ]
+          .filter(Boolean)
+          .join("\n");
+
+        const waUrl = `https://wa.me/${CMD_CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(
+          text
+        )}`;
+        window.open(waUrl, "_blank", "noopener,noreferrer");
+      });
+    }
+
+    /* ================= EMERALD ROTATING BORDER AUTHENTICATION SYSTEM ================= */
+    function initAuthSystem() {
+      const authModal = document.getElementById("authModal");
+      const openAuthBtn = document.getElementById("openAuthBtn");
+      const heroAuthBtn = document.getElementById("heroAuthBtn");
+      const mobileAuthBtn = document.getElementById("mobileAuthBtn");
+      const footerAuthLink = document.getElementById("footerAuthLink");
+      const closeAuthBtn = document.getElementById("closeAuthBtn");
+
+      const loginForm = document.getElementById("loginForm");
+      const registerForm = document.getElementById("registerForm");
+      const goToRegister = document.getElementById("goToRegister");
+      const goToSignIn = document.getElementById("goToSignIn");
+
+      const welcomeTitle = document.getElementById("welcomeTitle");
+      const welcomeLead = document.getElementById("welcomeLead");
+      const welcomeDesc = document.getElementById("welcomeDesc");
+
+      const loginFeedback = document.getElementById("loginFeedback");
+      const registerFeedback = document.getElementById("registerFeedback");
+
+      const userSessionPill = document.getElementById("userSessionPill");
+      const sessionUsername = document.getElementById("sessionUsername");
+      const logoutBtn = document.getElementById("logoutBtn");
+
+      const USERS_STORAGE_KEY = "cmd_secure_users_v1";
+      const SESSION_STORAGE_KEY = "cmd_active_session_v1";
+
+      function openAuthModal(mode = "login") {
+        switchAuthView(mode);
+        authModal.classList.add("open");
+        authModal.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeAuthModal() {
+        authModal.classList.remove("open");
+        authModal.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+      }
+
+      function switchAuthView(mode) {
+        clearFeedback(loginFeedback);
+        clearFeedback(registerFeedback);
+
+        if (mode === "register") {
+          loginForm.classList.remove("active");
+          registerForm.classList.add("active");
+          welcomeTitle.textContent = "JOIN US TODAY!";
+          welcomeLead.textContent = "Welcome to City Motors (CMD).";
+          welcomeDesc.textContent =
+            "Create your account to access student schedules, driving resources, and course updates.";
+        } else {
+          registerForm.classList.remove("active");
+          loginForm.classList.add("active");
+          welcomeTitle.textContent = "WELCOME BACK!";
+          welcomeLead.textContent = "Welcome to our platform.";
+          welcomeDesc.textContent =
+            "Sign in to access your account and explore everything we offer.";
+        }
+      }
+
+      [openAuthBtn, heroAuthBtn, mobileAuthBtn].forEach((btn) => {
+        if (btn) btn.addEventListener("click", () => openAuthModal("login"));
+      });
+
+      if (footerAuthLink) {
+        footerAuthLink.addEventListener("click", (e) => {
+          e.preventDefault();
+          openAuthModal("login");
+        });
+      }
+
+      if (window.location.hash === "#login") openAuthModal("login");
+      if (window.location.hash === "#register") openAuthModal("register");
+
+      closeAuthBtn.addEventListener("click", closeAuthModal);
+      authModal.addEventListener("click", (e) => {
+        if (e.target === authModal) closeAuthModal();
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && authModal.classList.contains("open")) {
+          closeAuthModal();
+        }
+      });
+
+      goToRegister.addEventListener("click", () => switchAuthView("register"));
+      goToSignIn.addEventListener("click", () => switchAuthView("login"));
+
+      document.querySelectorAll(".toggle-password").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const targetInput = document.getElementById(btn.getAttribute("data-target"));
+          const isPassword = targetInput.type === "password";
+          targetInput.type = isPassword ? "text" : "password";
+          btn.classList.toggle("visible", isPassword);
+        });
+      });
+
+      async function hashPasswordWithSalt(password, saltHex) {
+        const encoder = new TextEncoder();
+        const data = encoder.encode(`${saltHex}:${password}`);
+        const hashBuffer = await crypto.subtle.digest("SHA-256", data);
+        return Array.from(new Uint8Array(hashBuffer))
+          .map((b) => b.toString(16).padStart(2, "0"))
+          .join("");
+      }
+
+      function generateSaltHex() {
+        const bytes = new Uint8Array(16);
+        crypto.getRandomValues(bytes);
+        return Array.from(bytes)
+          .map((b) => b.toString(16).padStart(2, "0"))
+          .join("");
+      }
+
+      function getStoredUsers() {
+        try {
+          return JSON.parse(localStorage.getItem(USERS_STORAGE_KEY) || "[]");
+        } catch {
+          return [];
+        }
+      }
+
+      function saveStoredUsers(users) {
+        localStorage.setItem(USERS_STORAGE_KEY, JSON.stringify(users));
+      }
+
+      function updateSessionUI() {
+        const activeUser = sessionStorage.getItem(SESSION_STORAGE_KEY);
+        if (activeUser) {
+          sessionUsername.textContent = activeUser;
+          userSessionPill.hidden = false;
+          openAuthBtn.hidden = true;
+        } else {
+          userSessionPill.hidden = true;
+          openAuthBtn.hidden = false;
+        }
+      }
+
+      logoutBtn.addEventListener("click", () => {
+        sessionStorage.removeItem(SESSION_STORAGE_KEY);
+        updateSessionUI();
+      });
+
+      updateSessionUI();
+
+      registerForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        clearFeedback(registerFeedback);
+
+        const username = document.getElementById("regUsername").value.trim();
+        const email = document.getElementById("regEmail").value.trim().toLowerCase();
+        const password = document.getElementById("regPassword").value;
+        const confirmPassword = document.getElementById("regConfirmPassword").value;
+
+        if (!username || !email || !password || !confirmPassword) {
+          return showFeedback(registerFeedback, "All fields are required.", "error");
+        }
+
+        if (username.length < 3) {
+          return showFeedback(
+            registerFeedback,
+            "Username must be at least 3 characters.",
+            "error"
+          );
+        }
+
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          return showFeedback(
+            registerFeedback,
+            "Please enter a valid email address.",
+            "error"
+          );
+        }
+
+        if (password.length < 6) {
+          return showFeedback(
+            registerFeedback,
+            "Password must be at least 6 characters.",
+            "error"
+          );
+        }
+
+        if (password !== confirmPassword) {
+          return showFeedback(
+            registerFeedback,
+            "Passwords do not match. Please confirm your password.",
+            "error"
+          );
+        }
+
+        if (CMD_CONFIG.AUTH_API_ENDPOINT) {
+          try {
+            const res = await fetch(`${CMD_CONFIG.AUTH_API_ENDPOINT}/register`, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ username, email, password })
+            });
+            const result = await res.json();
+            if (!res.ok) {
+              return showFeedback(
+                registerFeedback,
+                result.message || "Registration failed.",
+                "error"
+              );
+            }
+          } catch {
+            return showFeedback(
+              registerFeedback,
+              "Unable to reach authentication server.",
+              "error"
+            );
+          }
+        } else {
+          const users = getStoredUsers();
+          const exists = users.some(
+            (u) =>
+              u.username.toLowerCase() === username.toLowerCase() || u.email === email
+          );
+          if (exists) {
+            return showFeedback(
+              registerFeedback,
+              "Username or email is already registered.",
+              "error"
+            );
+          }
+
+          const salt = generateSaltHex();
+          const passwordHash = await hashPasswordWithSalt(password, salt);
+          users.push({
+            username,
+            email,
+            salt,
+            passwordHash,
+            createdAt: new Date().toISOString()
+          });
+          saveStoredUsers(users);
+        }
+
+        registerForm.reset();
+        showFeedback(
+          registerFeedback,
+          "Registration successful! Switching to Sign In...",
+          "success"
+        );
+
+        setTimeout(() => {
+          switchAuthView("login");
+          document.getElementById("loginUsername").value = username;
+          showFeedback(
+            loginFeedback,
+            "Account created! Enter your password to sign in.",
+            "success"
+          );
+        }, 1100);
+      });
+
+      loginForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        clearFeedback(loginFeedback);
+
+        const username = document.getElementById("loginUsername").value.trim();
+        const password = document.getElementById("loginPassword").value;
+
+        if (!username || !password) {
+          return showFeedback(
+            loginFeedback,
+            "Please enter both your username and password.",
+            "error"
+          );
+        }
+
+        if (CMD_CONFIG.AUTH_API_ENDPOINT) {
+          try {
+            const res = await fetch(`${CMD_CONFIG.AUTH_API_ENDPOINT}/login`, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ username, password })
+            });
+            const result = await res.json();
+            if (!res.ok) {
+              return showFeedback(
+                loginFeedback,
+                result.message || "Invalid username or password.",
+                "error"
+              );
+            }
+          } catch {
+            return showFeedback(
+              loginFeedback,
+              "Unable to reach authentication server.",
+              "error"
+            );
+          }
+        } else {
+          const users = getStoredUsers();
+          const matchedUser = users.find(
+            (u) => u.username.toLowerCase() === username.toLowerCase()
+          );
+          if (!matchedUser) {
+            return showFeedback(
+              loginFeedback,
+              "Invalid username or password.",
+              "error"
+            );
+          }
+
+          const candidateHash = await hashPasswordWithSalt(password, matchedUser.salt);
+          if (candidateHash !== matchedUser.passwordHash) {
+            return showFeedback(
+              loginFeedback,
+              "Invalid username or password.",
+              "error"
+            );
+          }
+        }
+
+        sessionStorage.setItem(SESSION_STORAGE_KEY, username);
+        updateSessionUI();
+        loginForm.reset();
+        showFeedback(
+          loginFeedback,
+          `Welcome back, ${username}! Login successful.`,
+          "success"
+        );
+
+        setTimeout(closeAuthModal, 950);
+      });
+    }
+
+    function showFeedback(el, message, type) {
+      el.textContent = message;
+      el.className = `auth-feedback ${type}`;
+    }
+
+    function clearFeedback(el) {
+      el.textContent = "";
+      el.className = "auth-feedback";
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, (char) => {
+        const map = {
+          "&": "&amp;",
+          "<": "&lt;",
+          ">": "&gt;",
+          '"': "&quot;",
+          "'": "&#39;"
+        };
+        return map[char];
+      });
+    }
+  </script>
+</body>
+</html>
